@@ -1,0 +1,23 @@
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File sementara editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+
+# File log
+*.log
+
+# File environment rahasia
+.env
+.env.*
+!.env.example
+
+# Folder dependency jika npm/project tooling digunakan
+node_modules/

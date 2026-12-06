@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Ghita Naila Novitasari, an Information Systems student and Aspiring Web Developer. Showcasing a profile, skills, and projects currently in development.">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <script>
+    (function () {
+      var theme = null;
+      try {
+        theme = localStorage.getItem('naila-theme');
+      } catch (e) {}
+      if (theme !== 'dark' && theme !== 'light') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.style.colorScheme = theme;
+    })();
+  </script>
+  <title>Naila. &mdash; Creative Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=IBM+Plex+Mono:wght@500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container">
+        <a class="navbar-brand" href="#home" aria-label="Naila, back to home">
+          <span class="brand-text">Naila<span class="brand-dot" aria-hidden="true">.</span></span>
+        </a>
+
+        <div class="nav-actions d-flex align-items-center gap-2 order-lg-3">
+          <button
+            type="button"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="Light mode active. Switch to dark mode"
+            title="Light mode active. Switch to dark mode"
+          >
+            <span class="theme-toggle-icon" data-icon="sun" aria-hidden="true"></span>
+            <span class="visually-hidden">Light mode active</span>
+          </button>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#primary-nav"
+            aria-controls="primary-nav"
+            aria-expanded="false"
+            aria-label="Open navigation menu"
+          >
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="primary-nav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home" aria-current="page">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero-section" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <div class="hero-content">
+              <p class="section-eyebrow hero-eyebrow">
+                <span class="section-number">01 / Home</span>
+                <span class="eyebrow-text">Creative Developer Portfolio</span>
+              </p>
+              <h1 id="hero-title" class="hero-title">
+                <span class="title-line">Building <span class="title-highlight">ideas</span></span>
+                <span class="title-line">into digital</span>
+                <span class="title-line">experiences.</span>
+              </h1>
+              <p class="hero-intro">
+                I'm Naila, an <strong>Aspiring Web Developer</strong> currently building my skills in <strong>Frontend Development</strong> and <strong>Full Website Development</strong>. I enjoy turning ideas into clean, warm, and meaningful web experiences.
+              </p>
+              <div class="hero-actions d-flex flex-wrap">
+                <a class="btn-primary-cta" href="#projects">View Projects</a>
+                <a class="btn-secondary-cta" href="#contact">Get in Touch</a>
+                <a class="btn-secondary-cta" href="assets/documents/Naila-CV.pdf" download>Download CV</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-visual">
+              <div class="hero-visual-frame" data-asset-slot="hero-visual">
+                <img class="hero-visual-image" src="assets/images/profil.jpg" alt="Ghita Naila Novitasari" width="747" height="1024" fetchpriority="high">
+              </div>
+                <p class="hero-visual-meta" aria-hidden="true"><span class="typing-text">Aspiring Web Developer</span><span class="typing-caret" aria-hidden="true"></span></p>
+              <p class="hero-visual-tag" aria-hidden="true">Frontend &middot; Full Website</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section section-padding" aria-labelledby="about-title">
+      <div class="container">
+        <div class="row gy-4 gy-lg-5 align-items-start">
+          <div class="col-lg-5">
+            <figure class="about-figure">
+              <img class="about-image about-illustration" src="assets/images/about-illustration.png" alt="Illustration of a laptop coding workspace with a desk lamp, coffee, and plants" width="1363" height="729" loading="lazy" decoding="async">
+              <figcaption class="about-figure-caption">My coding workspace</figcaption>
+            </figure>
+          </div>
+
+          <div class="col-lg-7">
+            <p class="section-eyebrow">
+              <span class="section-number">02 / About</span>
+              <span class="eyebrow-text">About me</span>
+            </p>
+            <h2 id="about-title" class="section-title">A closer look at Naila</h2>
+            <p class="section-lead about-lead">
+              An Information Systems student with a growing interest in building thoughtful and well-crafted websites.
+            </p>
+            <div class="about-content">
+              <p>
+                I'm Ghita Naila Novitasari, an Information Systems student at Universitas Pamulang with a strong interest in web development, particularly frontend and full website development.
+              </p>
+              <p>
+                Through academic projects and an internship at Diskominfo KP3B Serang, where I contributed to website development, I've been building practical experience in creating structured, responsive, and user-focused websites. I'm eager to keep learning, strengthen my programming skills, and build digital solutions that are genuinely useful.
+              </p>
+            </div>
+
+            <div class="education-block">
+              <p class="education-label">Education</p>
+              <div class="education-card">
+                <div class="education-card-main">
+                  <p class="education-period">Current</p>
+                  <h3 id="education-title" class="education-degree">Information Systems</h3>
+                  <p class="education-institution">Universitas Pamulang</p>
+                </div>
+                <div class="education-card-meta">
+                  <div class="education-meta-item">
+                    <span class="education-meta-label">Status</span>
+                    <span class="education-meta-value">Fifth-semester student</span>
+                  </div>
+                  <div class="education-meta-item">
+                    <span class="education-meta-label">Focus</span>
+                    <span class="education-meta-value">Web development foundations</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section section-padding" aria-labelledby="skills-title">
+      <div class="container">
+        <p class="section-eyebrow">
+          <span class="section-number">03 / Skills</span>
+          <span class="eyebrow-text">Skills and tools</span>
+        </p>
+        <h2 id="skills-title" class="section-title">Skills I have been building</h2>
+        <p class="section-lead">
+          A grounded overview of the technologies I have learned or used so far. I continue to grow these skills through practice and projects.
+        </p>
+
+        <div class="skills-legend" role="group" aria-label="Skill status legend">
+          <span class="skill-status skill-status-focus">Current focus</span>
+          <span class="skill-status skill-status-used">Used in projects</span>
+          <span class="skill-status skill-status-learning">Currently learning</span>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article class="skill-group-card skill-group-card-focus">
+              <div class="skill-group-header">
+                <p class="skill-group-index">01</p>
+                <h3 class="skill-group-title">Frontend Development</h3>
+              </div>
+              <ul class="skill-list" aria-label="Frontend development skills">
+                <li class="skill-item">
+                  <span class="skill-name">HTML</span>
+                  <span class="skill-status skill-status-focus">Current focus</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">CSS</span>
+                  <span class="skill-status skill-status-focus">Current focus</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">JavaScript</span>
+                  <span class="skill-status skill-status-focus">Current focus</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="skill-group-card">
+              <div class="skill-group-header">
+                <p class="skill-group-index">02</p>
+                <h3 class="skill-group-title">Backend Development</h3>
+              </div>
+              <ul class="skill-list" aria-label="Backend development skills">
+                <li class="skill-item">
+                  <span class="skill-name">PHP</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">Java</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">JSP</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="skill-group-card">
+              <div class="skill-group-header">
+                <p class="skill-group-index">03</p>
+                <h3 class="skill-group-title">Database</h3>
+              </div>
+              <ul class="skill-list" aria-label="Database skills">
+                <li class="skill-item">
+                  <span class="skill-name">MySQL</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">SQLite</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="skill-group-card">
+              <div class="skill-group-header">
+                <p class="skill-group-index">04</p>
+                <h3 class="skill-group-title">Framework &amp; Development Tools</h3>
+              </div>
+              <ul class="skill-list" aria-label="Framework and development tools">
+                <li class="skill-item">
+                  <span class="skill-name">Bootstrap 5</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">Flutter</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">Dart</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">VS Code</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">OpenCode</span>
+                  <span class="skill-status skill-status-learning">Currently learning</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">Git</span>
+                  <span class="skill-status skill-status-learning">Currently learning</span>
+                </li>
+                <li class="skill-item">
+                  <span class="skill-name">GitHub</span>
+                  <span class="skill-status skill-status-learning">Currently learning</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="skill-group-card">
+              <div class="skill-group-header">
+                <p class="skill-group-index">05</p>
+                <h3 class="skill-group-title">UI/UX Design</h3>
+              </div>
+              <ul class="skill-list" aria-label="UI/UX design skills">
+                <li class="skill-item">
+                  <span class="skill-name">Figma</span>
+                  <span class="skill-status skill-status-used">Used in projects</span>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects-section section-padding" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="section-eyebrow">
+          <span class="section-number">04 / Projects</span>
+          <span class="eyebrow-text">Selected works</span>
+        </p>
+        <h2 id="projects-title" class="section-title">Projects and selected work</h2>
+        <p class="section-lead">
+          A collection of completed academic and internship projects, each presented with its technologies, features, and contributions.
+        </p>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section section-padding" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="row gy-4 gy-lg-5 align-items-start">
+          <div class="col-lg-5">
+            <p class="section-eyebrow">
+              <span class="section-number">05 / Contact</span>
+              <span class="eyebrow-text">Let's connect</span>
+            </p>
+            <h2 id="contact-title" class="section-title">Get in touch</h2>
+            <p class="section-lead contact-lead">
+              I'm open to job opportunities, collaborations, and project discussions in web development. Feel free to reach out through any of these channels.
+            </p>
+            <div class="contact-actions">
+              <a class="btn-primary-cta" href="mailto:naila.gnovitasari@gmail.com" aria-label="Send email to Ghita Naila Novitasari">Email Me</a>
+              <a class="btn-secondary-cta" href="https://wa.me/6285211266447" target="_blank" rel="noopener noreferrer" aria-label="Chat with Ghita Naila Novitasari on WhatsApp (opens in new tab)">WhatsApp</a>
+            </div>
+            <p class="contact-note">Serang, Banten, Indonesia</p>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-card">
+              <p class="contact-card-label">Contact channels</p>
+              <ul class="contact-list" aria-label="Contact and social media list">
+                <li class="contact-item">
+                  <div class="contact-item-main">
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value"><a class="contact-link" href="mailto:naila.gnovitasari@gmail.com">naila.gnovitasari@gmail.com</a></span>
+                  </div>
+                  <span class="contact-status">Send email</span>
+                </li>
+                <li class="contact-item">
+                  <div class="contact-item-main">
+                    <span class="contact-label">WhatsApp</span>
+                    <span class="contact-value"><a class="contact-link" href="https://wa.me/6285211266447" target="_blank" rel="noopener noreferrer">+62 852-1126-6447</a></span>
+                  </div>
+                  <span class="contact-status">Chat</span>
+                </li>
+                <li class="contact-item">
+                  <div class="contact-item-main">
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value"><a class="contact-link" href="https://www.linkedin.com/in/ghita-nailan-625763335/" target="_blank" rel="noopener noreferrer">Ghita Naila Novitasari</a></span>
+                  </div>
+                  <span class="contact-status">View profile</span>
+                </li>
+                <li class="contact-item">
+                  <div class="contact-item-main">
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value"><a class="contact-link" href="https://github.com/nailagnovitasari-dotcom" target="_blank" rel="noopener noreferrer">@nailagnovitasari-dotcom</a></span>
+                  </div>
+                  <span class="contact-status">View profile</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="project-detail-modal" tabindex="-1" aria-labelledby="project-detail-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+      <div class="modal-content project-detail-modal-content">
+        <div class="modal-header">
+          <div>
+            <p class="project-detail-eyebrow">
+              <span id="project-detail-number">01</span>
+              <span aria-hidden="true">&middot;</span>
+              <span id="project-detail-category">Web Development</span>
+            </p>
+            <h2 class="modal-title" id="project-detail-title">Project title</h2>
+            <div id="project-detail-status" class="project-detail-status"></div>
+          </div>
+          <button type="button" class="modal-close-btn" data-bs-dismiss="modal" aria-label="Close project details"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body" tabindex="0">
+          <div class="project-detail-grid">
+            <div class="project-detail-media" id="project-detail-media"></div>
+            <div class="project-detail-info">
+              <p id="project-detail-description" class="project-detail-description"></p>
+              <div class="project-detail-section">
+                <h3 class="project-detail-heading">Technologies</h3>
+                <div id="project-detail-tech"></div>
+                <p id="project-detail-tech-note" class="project-detail-note" hidden></p>
+              </div>
+              <div class="project-detail-section">
+                <h3 class="project-detail-heading">Features</h3>
+                <div id="project-detail-features"></div>
+              </div>
+              <div class="project-detail-section">
+                <h3 class="project-detail-heading">Contribution</h3>
+                <div id="project-detail-contributions"></div>
+                <p id="project-detail-contribution-note" class="project-detail-note" hidden></p>
+              </div>
+              <div class="project-detail-section project-detail-links" id="project-detail-actions" hidden></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4 footer-main">
+        <div class="col-lg-5">
+          <a class="footer-brand" href="#home" aria-label="Naila, back to home">
+            <span class="brand-text">Naila<span class="brand-dot">.</span></span>
+          </a>
+          <p class="footer-description">
+            A personal portfolio website built to share my learning journey, skills, and projects in web development.
+          </p>
+        </div>
+
+        <div class="col-lg-3 col-sm-6">
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-nav" aria-label="Footer navigation">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-sm-6">
+          <h2 class="footer-heading">Connect</h2>
+          <ul class="footer-social" aria-label="Social media">
+            <li><a class="footer-social-placeholder" href="mailto:naila.gnovitasari@gmail.com">Email</a></li>
+            <li><a class="footer-social-placeholder" href="https://www.linkedin.com/in/ghita-nailan-625763335/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a class="footer-social-placeholder" href="https://github.com/nailagnovitasari-dotcom" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Naila. All rights reserved.</p>
+        <a class="back-to-top" href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,299 @@
+/* ============================================
+   Responsive Styles - Naila Portfolio
+   Desktop base: >=1024px (style.css)
+   Tablet: 768px - 1023.98px
+   Mobile: <768px
+   Small mobile: <360px
+   ============================================ */
+
+/* ---- Global overflow guard ---- */
+html,
+body {
+  overflow-x: clip;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+h1, h2, h3, h4, p, li, span, a {
+  overflow-wrap: break-word;
+}
+
+/* ---- Tablet: 768px - 1023.98px ---- */
+@media (max-width: 1023.98px) {
+  .section-padding {
+    padding: 5.5rem 0;
+  }
+
+  .section-padding > .container {
+    padding-right: 0;
+  }
+
+  .site-header .navbar {
+    min-height: 64px;
+  }
+
+  .site-header .container {
+    min-height: 64px;
+  }
+
+  .navbar-collapse {
+    margin-top: 0.75rem;
+    padding: 0.5rem 0 1rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .navbar-nav {
+    gap: 0;
+  }
+
+  .navbar-nav .nav-link {
+    margin: 0;
+    padding: 0.875rem 0;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar-nav .nav-link::after {
+    bottom: 0.5rem;
+  }
+
+  .hero-section {
+    padding: 4.5rem 0 5.5rem;
+  }
+
+  .hero-title {
+    max-width: 12ch;
+  }
+
+  .hero-visual {
+    padding: 1rem;
+  }
+
+  .project-card-featured .project-image-placeholder {
+    min-height: 280px;
+  }
+
+  .project-card-featured .project-content {
+    padding: 1.5rem;
+  }
+
+  .site-footer {
+    padding: 4rem 0 2rem;
+  }
+}
+
+/* ---- Mobile: <768px ---- */
+@media (max-width: 767.98px) {
+  .container {
+    width: min(100% - 2.5rem, var(--container-max));
+  }
+
+  .section-padding {
+    padding: 4rem 0;
+  }
+
+  .section-title {
+    max-width: 100%;
+  }
+
+  .section-lead {
+    font-size: 1rem;
+  }
+
+  .hero-section {
+    padding: 3.5rem 0 4rem;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: clamp(2.75rem, 11vw, 4.5rem);
+    max-width: 11ch;
+  }
+
+  .hero-intro {
+    font-size: 1rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn-primary-cta,
+  .hero-actions .btn-secondary-cta,
+  .contact-actions .btn-primary-cta,
+  .contact-actions .btn-secondary-cta {
+    width: 100%;
+  }
+
+  .contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-visual {
+    padding: 0.75rem 0 0;
+    max-width: 32rem;
+    margin: 0 auto;
+  }
+
+  .hero-visual-meta,
+  .hero-visual-tag {
+    font-size: 0.625rem;
+    letter-spacing: 0.1em;
+  }
+
+  .about-figure {
+    max-width: 32rem;
+  }
+
+  .education-card {
+    padding: 1.25rem;
+  }
+
+  .skills-legend {
+    margin: 1.25rem 0 1.75rem;
+  }
+
+  .skill-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+  }
+
+  .skill-item .skill-status {
+    white-space: normal;
+  }
+
+  .project-card {
+    padding: 1.25rem;
+  }
+
+  .project-card-featured .project-content {
+    padding: 1.25rem;
+  }
+
+  .project-image-placeholder,
+  .project-card-featured .project-image-placeholder {
+    min-height: 220px;
+  }
+
+  .project-detail-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .project-detail-modal-content .modal-header,
+  .project-detail-modal-content .modal-body {
+    padding: 1.25rem;
+  }
+
+  .contact-card {
+    padding: 1.25rem;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .contact-status {
+    white-space: normal;
+  }
+
+  .site-footer {
+    padding: 4rem 0 2rem;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+  }
+
+  .back-to-top {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
+
+/* ---- Small mobile: <360px ---- */
+@media (max-width: 359.98px) {
+  .container {
+    width: min(100% - 2rem, var(--container-max));
+  }
+
+  .section-padding {
+    padding: 3.5rem 0;
+  }
+
+  .hero-title {
+    font-size: clamp(2.5rem, 12vw, 3.25rem);
+  }
+
+  .btn-primary-cta,
+  .btn-secondary-cta,
+  .project-detail-btn {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .hero-visual-meta,
+  .hero-visual-tag {
+    position: static;
+    display: inline-flex;
+    margin-top: 0.75rem;
+  }
+
+  .hero-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .hero-visual-meta {
+    align-self: flex-end;
+    order: -1;
+    margin-top: 0;
+  }
+
+  .hero-visual-tag {
+    align-self: flex-start;
+  }
+}
+
+/* ---- Touch devices: reduce hover-only motion ---- */
+@media (hover: none) {
+  .project-card:hover,
+  .skill-group-card:hover,
+  .btn-primary-cta:hover,
+  .btn-secondary-cta:hover,
+  .project-detail-btn:hover {
+    transform: none;
+  }
+}
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
