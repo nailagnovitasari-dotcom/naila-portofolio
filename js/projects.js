@@ -188,7 +188,7 @@ const PROJECTS = [
     image: 'assets/images/peternakan/Screenshot 2026-12-06 221949.png',
     imageAlt: 'Peternakan Sejahtera homepage welcoming visitors with an introduction, farm image, and livestock services',
     screenshotLayout: 'wide',
-    repoUrl: 'https://github.com/nailagnovitasari-dotcom/peternakan-sejahtera',
+    repoUrl: 'https://github.com/nailagnovitasari-dotcom/peternakan',
     repoLabel: 'View GitHub Repository',
     screenshots: [
       { src: 'assets/images/peternakan/Screenshot 2026-12-06 221949.png', alt: 'Peternakan Sejahtera homepage welcoming visitors with an introduction, farm image, and livestock services' },
